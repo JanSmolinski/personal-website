@@ -34,6 +34,7 @@ const COURSES = [
 const REVIEWING = [
   ["AI and Ethics", "https://link.springer.com/journal/43681", "Springer Nature"],
   ["AI & Society", "https://link.springer.com/journal/146", "Springer Nature"],
+  ["Discover Artificial Intelligence", "https://link.springer.com/journal/44163", "Springer Nature"],
   ["Humanities and Social Sciences Communications", "https://www.nature.com/palcomms/", "Springer Nature"],
   ["Negotiation and Conflict Management Research", "https://ncmr.lps.library.cmu.edu/", "IACM"],
 ];
