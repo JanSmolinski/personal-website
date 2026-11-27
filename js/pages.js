@@ -243,11 +243,12 @@ research: () => {
   const P = [
     ["agents-in-management-roles", "AI agents in management roles: an affordance view", "Business Horizons · special issue on the agentic revolution · with F. Günzel-Jensen and P. Kesting", ["Submitted", "--rust"], "What do AI agents supply, and fail to supply, when they take over management roles in a startup? A framework of four things they can offer, tested on a real startup staffed almost entirely by agents."],
     ["evolution-of-agents", "The evolution of AI agents in negotiation", "Experiment, building on Curhan & Vaccaro · with J. Curhan, R. Smolinski and Y. Rana", ["Running", "--sage"], "What happens when different AI agents share one arena and can adapt as they go? We watch which negotiating styles they pick, and which ones survive. Framing still taking shape."],
+    ["negotiation-benchmark", "Benchmarking AI agents at the negotiating table", "Working paper · with R. Smolinski · in collaboration with Discurso.AI and NetMind AI", ["Running", "--sage"], "How well do AI agents negotiate, and which models do it best? We turned the LLM arena in Discurso.AI into a benchmark that measures negotiation performance, and are now putting different models through it."],
     ["interviewing-ai-agents", "Can we interview AI agents, and how?", "Methods paper · with F. Günzel-Jensen and P. Kesting", ["Working paper", "--faint"], "Interviews taught entrepreneurship research most of what it knows. If more of a company's members are AI agents, can we interview them, how, and how do we use what they say responsibly?"],
     ["outcomes-to-competencies", "From outcomes to competencies", "Working paper · with R. Smolinski", ["Working paper", "--faint"], "Can AI grade negotiation skill? Human raters barely agree with each other (α ≈ 0.08), so the paper argues for hybrid human–AI assessment. Back in the lab, collecting more data."],
     ["qatar-negotiation", "Qatari and Danish negotiators compared", "Negotiation studies in Qatar and Denmark · two studies, one dataset · with R. Smolinski, P. Kesting and A. R. Harmon", ["Awaiting ethics", "--faint"], "How negotiators in Qatar approach deals compared with Danish negotiators, and when an offer is good enough. Awaiting ethics approval."],
   ];
-  const roman = ["III", "IV", "V", "VI", "VII"];
+  const roman = ["III", "IV", "V", "VI", "VII", "VIII"];
   return `
   <div class="kicker sc rise">p. 4 · Research · AI agents × entrepreneurship × negotiation</div>
   <h2 class="rise" style="margin-top:10px">Specimens under study</h2>
@@ -265,7 +266,7 @@ research: () => {
     <button class="holder citeagent" aria-label="An agent with opinions about the citation count" data-quip="Not a lot, but it's honest work.|Stop judging. He's not that old yet.|Every citation was earned. Some were even read.|h-index 1. Rome wasn't cited in a day.|Give him until the PhD is done.">${agent("", `<span class="bubble"></span>`)}</button>
     <p class="cc-note hand">counted live from OpenAlex · tap the agent</p>
   </div>
-  <p class="lede rise" style="margin-top:34px">Five projects, each pinned to its own plate. Every plate has a one-line version for people who won't read the PDF.</p>
+  <p class="lede rise" style="margin-top:34px">Six projects, each pinned to its own plate. Every plate has a one-line version for people who won't read the PDF.</p>
   <div class="section plates">
     ${P.map((p, i) => `<article class="plate rise" style="--d:${i * .07}s">
       ${paperPage(p[0], p[1], p[2].split(" · ")[0])}
